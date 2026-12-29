@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Kernel Manager
+GenericName=Kernel Manager
+Comment=Choose, download and configure Linux kernels on Fedora Asahi Remix
+Exec=kernel-manager
+Icon=io.github.local.KernelManager
+Terminal=false
+Categories=System;GTK;
+Keywords=kernel;boot;grub;grubby;asahi;dnf;
+StartupNotify=true
